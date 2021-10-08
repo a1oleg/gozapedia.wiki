@@ -15,8 +15,7 @@
       <li><a href="../podgotovka-uchastnika/bank-garant.html">банковская гарантия</a></li>	  
 	  </ul>
 	  </div>
-	  
-	 <div class="col-md-4">
+	  <div class="col-md-4">
 	  <b>электронный аукцион 44-фз:</b>
       <ul id="aukcion">
 	  <li><a href="../aukcion/elektronnyj-aukcion-po-44-fz.html">этапы и порядок проведения</a></li>
@@ -26,8 +25,7 @@
       <li><a href="../aukcion/zaklyuchenie.html">заключение контракта по итогам аукциона</a></li>
      </ul>
 	 </div>
-	 
-     <div class="col-md-4">
+	 <div class="col-md-4">
 	  <b>бывшие "бумажными" закупки 44-фз:</b>
 	  <ul id="bumazhnye">
 	  <li><a href="../bumazhnye/zapros-kotirovok.html">запрос котировок</a></li>
@@ -37,17 +35,15 @@
 	  <li><a href="../bumazhnye/drugie-konkursy.html">конкурс с ограниченным участием и двухэтапный</a></li>
       </ul>
 	  </div>
-     
-	 <div class="col-md-4">
+<div class="col-md-4">
 	  <b>223-фз:</b>
 	   <ul id="main223">	          
        <li><a href="../223-fz.html">область применения</a> и отличие от 44-фз.</li>
        <li><a href="../zp223fz.html">запрос предложений по 223-фз</a></li>
 	   <li><a href="../bedy223fz.html">проблемы 223-фз</a></li>
        </ul>
-	   </div>     
-     
-	 <div class="col-md-4">
+	   </div>
+<div class="col-md-4">
 	  <b>Инструкция заказчика 44-фз:</b>
 	  <ul  id="instrukcija-zak">
 	  <li><a href="../instrukcija-zakazchika-44-fz/kontraktnaja-sluzhba.html">контрактная служба</a></li>
