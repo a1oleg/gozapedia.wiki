@@ -2,7 +2,7 @@
      <div class="col-md-4">
 	  <b>Подготовка участников:</b>
 	  <ul id="podgotovka-uch">
-	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5:-%D0%BC%D0%B8%D1%84%D1%8B-%D0%B3%D0%BE%D1%81%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0"</a></li>
+	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5:-%D0%BC%D0%B8%D1%84%D1%8B-%D0%B3%D0%BE%D1%81%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0">введение: мифы госзаказа</a></li>
 	  <li><a href="../podgotovka-uchastnika/poisk-goszakaz.html">поиск госзаказов</a></li>
       <li><a href="../podgotovka-uchastnika/ep.html">электронная подпись для госзакупок</a></li>
       <li><a href="../podgotovka-uchastnika/akkreditacija.html">аккредитация на площадках</a></li>
