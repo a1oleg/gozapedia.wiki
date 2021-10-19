@@ -21,7 +21,7 @@
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD-%D0%B2-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9-%D1%84%D0%BE%D1%80%D0%BC%D0%B5">этапы и порядок проведения</a></li>
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D0%B8">первая часть заявки</a></li>
       <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D0%B8">вторая часть заявки.</a>&nbsp;<a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F">Декларация</a></li>
-      <li><a href="../aukcion/torgi-uchastnikov-aukciona.html">торги на аукционе</a></li>
+      <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D1%82%D0%BE%D1%80%D0%B3%D0%B8-%D0%BD%D0%B0-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%BC-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B5">торги на аукционе</a></li>
       <li><a href="../aukcion/zaklyuchenie.html">заключение контракта по итогам аукциона</a></li>
      </ul>
 	 </div>
