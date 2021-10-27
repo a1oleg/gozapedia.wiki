@@ -25,4 +25,10 @@
 <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B8%D1%82%D0%BE%D0%B3%D0%B0%D0%BC-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0">заключение контракта по итогам аукциона</a></li>  
      </ul>
 	 </div>
+<div class="col-md-4">
+	  <b>бывшие "бумажными" закупки 44-фз:</b>
+	  <ul id="bumazhnye">
+	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81-%D0%BA%D0%BE%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA">запрос котировок</a></li>      
+      </ul>
+	  </div>
 </nav>
