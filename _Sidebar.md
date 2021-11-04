@@ -1,5 +1,4 @@
 <nav>
-     <div class="col-md-4">
 	  <b>Подготовка участников:</b>
 	  <ul id="podgotovka-uch">
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5:-%D0%BC%D0%B8%D1%84%D1%8B-%D0%B3%D0%BE%D1%81%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0">введение: мифы госзаказа</a></li>
@@ -14,8 +13,6 @@
       <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%B0#%D0%B0%D0%BD%D1%82%D0%B8%D0%B4%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BC%D0%B5%D1%80%D1%8B">антидемпинг</a></li>
       <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F-%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D0%B8%D1%8F">банковская гарантия</a></li>	  
 	  </ul>
-	  </div>
-<div class="col-md-4">
 	  <b>электронный аукцион 44-фз:</b>
       <ul id="aukcion">
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD-%D0%B2-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9-%D1%84%D0%BE%D1%80%D0%BC%D0%B5">этапы и порядок проведения</a></li>
@@ -24,8 +21,6 @@
 <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D1%82%D0%BE%D1%80%D0%B3%D0%B8-%D0%BD%D0%B0-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%BC-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B5">торги на аукционе</a></li>
 <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%B0-%D0%BF%D0%BE-%D0%B8%D1%82%D0%BE%D0%B3%D0%B0%D0%BC-%D0%B0%D1%83%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0">заключение контракта по итогам аукциона</a></li>  
      </ul>
-	 </div>
-<div class="col-md-4">
 	  <b>бывшие "бумажными" закупки 44-фз:</b>
 	  <ul id="bumazhnye">
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81-%D0%BA%D0%BE%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA">запрос котировок</a></li> 
@@ -34,11 +29,8 @@
 <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9">запрос предложений</a></li>
 <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81-%D1%81-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%D0%BC-%D0%B8-%D0%B4%D0%B2%D1%83%D1%85%D1%8D%D1%82%D0%B0%D0%BF%D0%BD%D1%8B%D0%B9">конкурс с ограниченным участием и двухэтапный</a></li>
       </ul>
-	  </div>
 <b>223-фз:</b>
 	   <ul id="main223">	          
        <li><a href="https://github.com/a1oleg/gozapedia/wiki/223-%D1%84%D0%B7-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F">область применения</a> и отличие от 44-фз.</li>
-       <li><a href="../zp223fz.html">запрос предложений по 223-фз</a></li>
-	   <li><a href="../bedy223fz.html">проблемы 223-фз</a></li>
        </ul>
 </nav>
