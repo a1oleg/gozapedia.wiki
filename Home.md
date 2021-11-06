@@ -39,7 +39,7 @@
 	  <b>223-фз:</b>
 	   <ul id="main223">	          
        <li><a href="https://github.com/a1oleg/gozapedia/wiki/223-%D1%84%D0%B7-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F">область применения</a> и отличие от 44-фз.</li>
-       <li><a href="../zp223fz.html">запрос предложений по 223-фз</a></li>
+       <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%BF%D0%BE-223-%D1%84%D0%B7">запрос предложений по 223-фз</a></li>
 	   <li><a href="../bedy223fz.html">проблемы 223-фз</a></li>
        </ul>
 	   </div>
