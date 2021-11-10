@@ -47,7 +47,7 @@
 	  <b>Инструкция заказчика 44-фз:</b>
 	  <ul  id="instrukcija-zak">
 	  <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%B0%D1%8F-%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0">контрактная служба</a></li>
-      <li><a href="../instrukcija-zakazchika-44-fz/plan-grafik.html">план-график</a></li>
+      <li><a href="https://github.com/a1oleg/gozapedia/wiki/%D0%BF%D0%BB%D0%B0%D0%BD-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA">план-график</a></li>
 	  <li><a href="../instrukcija-zakazchika-44-fz/tz.html ">описание объекта закупки</a></li>
       <li><a href="../instrukcija-zakazchika-44-fz/iiz.html ">инструкция по заполнению заявки</a></li>
       <li><a href="../instrukcija-zakazchika-44-fz/nmc.html">начальная максимальная цена (НМЦ)</a></li><li><a href="../instrukcija-zakazchika-44-fz/proekt-kontrakta.html">проект контракта и контракт</a></li>
